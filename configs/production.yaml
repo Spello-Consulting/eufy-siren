@@ -87,7 +87,7 @@ Siren:
 
 HeartbeatMonitor:
   Enable: True
-  WebsiteURL: https://uptime.betterstack.com/api/v1/heartbeat/VaG1iwrEaawGa7eSiJUBLxiu
+  WebsiteURL: https://sydneyapp.desmana-eagle.ts.net:8444/ping/dxtpntnko7fudiehq7rjug/spello-eufy-siren
   HeartbeatTimeout: 5
   # How often to post the state to the heartbeat monitor (in seconds)
   Frequency: 60
